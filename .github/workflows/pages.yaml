@@ -37,8 +37,7 @@ jobs:
     steps:
       - name: Report build status
         run: |
-          gh api -X POST "repos/${{ github.repository }}/pages/telemetry" \
-          {}
+          gh api -X POST /repos/${{ github.repository }}/pages/telemetry
 
   # 3) Deploy to GitHub Pages
   deploy:
