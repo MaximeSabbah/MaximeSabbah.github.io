@@ -18,6 +18,10 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          # If you want to build your private fork:
+          repository: msabbah06/msabbah.github.io
+          token: ${{ secrets.PAT_READ }}
 
       - name: Build site with Jekyll
         uses: actions/jekyll-build-pages@v1
