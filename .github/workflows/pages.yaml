@@ -39,8 +39,10 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh api -X POST /repos/${{ github.repository }}/pages/telemetry
-  
+          gh api \
+            -X POST /repos/${{ github.repository }}/pages/telemetry \
+            -f run_id=${{ github.run_id }}
+            
   # 3) Deploy to GitHub Pages
   deploy:
     needs: [build]
