@@ -30,18 +30,6 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         # by default this artifacts gets the name "github-pages"
   
-  # 2) Report build status (telemetry)
-  report-build-status:
-    needs: build
-    runs-on: ubuntu-latest
-    steps:
-      - name: Report build status
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          gh api \
-            -X POST /repos/${{ github.repository }}/pages/telemetry \
-            -f run_id=${{ github.run_id }}
             
   # 3) Deploy to GitHub Pages
   deploy:
