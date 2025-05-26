@@ -144,39 +144,38 @@
 
 
   <tr>
-    <td width="40%" valign="top" align="center"><a href="https://human-as-robot.github.io/">
-    <video playsinline autoplay loop muted src="images/hat/hat_demo.mp4" poster="./images/loading-icon.gif" alt="sym" width="90%" style="padding-top:0px;padding-bottom:0px;border-radius:15px;"></video>
+    <td width="40%" valign="top" align="center"><a href="https://gepettoweb.laas.fr/articles/sabbah_iros2025.html">
+    <video playsinline autoplay loop muted src="images/sabbah2025iros/demo.mp4" poster="./images/loading-icon.gif" alt="sym" width="90%" style="padding-top:0px;padding-bottom:0px;border-radius:15px;"></video>
     </a></td>
     <td width="60%" valign="top">
-      <p><a href="https://human-as-robot.github.io/" id="HAT">
-      <heading>Humanoid Policy ~ Human Policy</heading></a><br>
-      Ri-Zhao Qiu*, Shiqi Yang*, Xuxin Cheng*, Chaitanya Chawla, Jialong Li, Tairan He, Ge Yan, David J. Yoon, Ryan Hoque, Lars Paulsen, Ge Yang, Jian Zhang, Sha Yi, Guanya Shi, Xiaolong Wang<br>
-      2025<br>
+      <p><a href="https://gepettoweb.laas.fr/articles/sabbah_iros2025.html" id="sabbah2025iros">
+      <heading>Optimal Motion Prediction for Human-to-Robot Handovers</heading></a><br>
+      Maxime Sabbah, Krzysztof Wojciechowski, Harold Soh, David Hsu, Ludovic Righetti, Nicolas Mansard, Bruno Watier, Vincent Bonnet <br>
+      Submitted to IEEE IROS 2025<br>
       </p>
-      <div class="paper" id="hat">
-      <a href="https://human-as-robot.github.io/">webpage</a> |
-      <a href="https://arxiv.org/pdf/2503.13441">pdf</a> |
-      <a href="javascript:toggleblock('hat_abs')">abstract</a> |
-      <a shape="rect" href="javascript:togglebib('hat')" class="togglebib">bibtex</a> |
-      <a href="https://arxiv.org/abs/2503.13441">arXiv</a> |
-      <a href="https://github.com/RogerQi/human-policy">code</a> 
+      <div class="paper" id="sabbah2025iros">
+      <a href="https://gepettoweb.laas.fr/articles/sabbah_iros2025.html">webpage</a> |
+      <a href="https://hal.science/hal-04970974v1">pdf</a> |
+      <a href="javascript:toggleblock('sabbah2025iros_abs')">abstract</a> |
+      <a shape="rect" href="javascript:togglebib('sabbah2025iros')" class="togglebib">bibtex</a> |
+      <a href="https://hal.science/hal-04970974v1">HAL</a> |
+      <a href="https://gitlab.laas.fr/msabbah/panda_torque_mpc">code</a> 
 
       
 
-      <p align="justify"> <i id="hat_abs">Training manipulation policies for humanoid robots with diverse data enhance their robustness and generalization across tasks and platforms. However, learning solely from robot demonstrations is labor-intensive, requiring expensive tele-operated data collection which is difficult to scale. This paper investigates a more scalable data source, egocentric human demonstrations, to serve as cross-embodiment training data for robot learning. We mitigate the embodiment gap between humanoids and humans from both the data and modeling perspectives. We collect an egocentric task-oriented dataset (PH2D) that is directly aligned with humanoid manipulation demonstrations. We then train a human-humanoid behavior policy, which we term Human Action Transformer (HAT). The state-action space of HAT is unified for both humans and humanoid robots and can be differentiably retargeted to robot actions. Co-trained with smaller-scale robot data, HAT directly models humanoid robots and humans as different embodiments without additional supervision. We show that human data improves both generalization and robustness of HAT with significantly better data collection efficiency.</i></p>
+      <p align="justify"> <i id="sabbah2025iros_abs">Seamless human-robot handovers require precision, timing, and safety. In the absence of visual feedback for humans, robots rely on accurately estimating and predicting their motion. In this work, a real-time human motion prediction and estimation framework for human-to-robot handovers relying on a planar biomechanical model and cost functions extracted from the motor control literature is proposed. Thanks to inverse reinforcement learning, it is possible to iteratively determine the optimal weighting of these cost functions by solving a direct optimal control problem for reaching tasks. An affordable, markerless human pose estimation pipeline was used to estimate in real-time and predict the human arm motion. These predictions were then integrated into a model predictive controller for a seven-degree-of-freedom robot manipulator, successfully intercepting participants' hands in 88.6 ± 8.0% of trials, 0.63s before they reached their intended final hand pose. Experimental validation with blindfolded participants resulted in a predicted joint angle error of 8.7±4.6deg during handover trials. The proposed framework offers a promising solution for safe and effective human-to-robot handovers, particularly for applications involving visually impaired users.</i></p>
 
 <pre xml:space="preserve">
-  @article{qiu2025-humanpolicy,
-    title={Humanoid Policy \~{} Human Policy},
-    author={Ri-Zhao Qiu and Shiqi Yang and Xuxin Cheng and Chaitanya Chawla and Jialong Li and Tairan He and Ge Yan and David J. Yoon and Ryan Hoque and Lars Paulsen and Ge Yang and Jian Zhang and Sha Yi and Guanya Shi and Xiaolong Wang},
-    journal={arXiv preprint arXiv:2503.13441},
-    year={2025}
-  }
+  @article{sabbah2025iros,
+  title={Optimal Motion Prediction for Human-to-Robot Handovers},
+  author={Sabbah, Maxime and Wojciechowski, Krzysztof and Soh, Harold and Hsu, David and Righetti, Ludovic and Mansard, Nicolas and Watier, Bruno and Bonnet, Vincent},
+  year={2025}
+ }
 </pre>
       </div>
     </td>
   </tr>
-
+<!-- 
   <tr>
     <td width="40%" valign="top" align="center"><a href="https://lecar-lab.github.io/wococo/">
     <video playsinline autoplay loop muted src="images/wococo/wococo-preview.mp4" poster="./images/loading-icon.gif" alt="sym" width="90%" style="padding-top:0px;padding-bottom:0px;border-radius:15px;"></video>
@@ -328,7 +327,7 @@
 </pre>
       </div>
     </td>
-  </tr>
+  </tr> -->
 
 
 </table>
