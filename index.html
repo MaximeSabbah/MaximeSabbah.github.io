@@ -72,6 +72,21 @@
   <!-- End : Google Analytics Code -->
   <!-- Scramble Script by Jeff Donahue -->
   <script src="js/scramble.js"></script>
+  <script>
+    function togglebib(id) {
+      const bib = document.getElementById(id + '_bib');
+      if (!bib) {
+        console.warn(`togglebib: no element with id="${id}_bib"`);
+        return;
+      }
+      bib.style.display = (bib.style.display === 'none' ? 'block' : 'none');
+    }
+    function toggleblock(id) {
+      const block = document.getElementById(id);
+      if (!block) { console.warn(`toggleblock: no element with id="${id}"`); return; }
+      block.style.display = (block.style.display === 'none' ? 'block' : 'none');
+    }
+  </script>
 </head>
  
 <body>
@@ -192,7 +207,7 @@
       </p>
       <div class="paper" id="sabbah2024sensors">
       <a href="https://ieeexplore.ieee.org/document/10738286">webpage</a> |
-      <a href="https://hal.science/hal-04748281/">pdf</a> |
+      <a href="https://hal.science/hal-04748281/document">pdf</a> |
       <a href="javascript:toggleblock('sabbah2024sensors_abs')">abstract</a> |
       <a shape="rect" href="javascript:togglebib('sabbah2024sensors')" class="togglebib">bibtex</a> |
       <a href="https://hal.science/hal-04748281/">HAL</a> |
@@ -213,6 +228,59 @@
       </div>
     </td>
   </tr>
+
+<table width="100%" align="center" border="0" cellspacing="0" cellpadding="15">
+  <tr>
+    <td width="40%" valign="top" align="center">
+      <a href="https://gepettoweb.laas.fr/articles/adjel_biorob2024.html">
+        <video playsinline autoplay loop muted
+               src="images/adjel2024biorob/demo.mp4"
+               poster="./images/loading-icon.gif"
+               alt="sym" width="90%"
+               style="border-radius:15px;"></video>
+      </a>
+    </td>
+    <td width="60%" valign="top">
+      <p>
+        <a href="https://gepettoweb.laas.fr/articles/adjel_biorob2024.html">
+          <strong>Lower Limbs Human Motion Estimation From Sparse Multi-Modal Measurements</strong>
+        </a><br>
+        Mohamed Adjel, Maxime Sabbah, Raphaël Dumas, Marta Mirkov, Nicolas Mansard, Samer Mohammed, Vincent Bonnet<br>
+        IEEE RAS EMBS 10th Int. Conf. on Biomedical Robotics and Biomechatronics, Sep 2024, Heidelberg, Germany
+      </p>
+
+      <div class="paper">
+        <a href="https://gepettoweb.laas.fr/articles/adjel_biorob2024.html">webpage</a> |
+        <a href="https://hal.science/hal-04504752v1/document">pdf</a> |
+        <a href="javascript:toggleblock('adjel2024biorob_abs')">abstract</a> |
+        <a href="javascript:togglebib('adjel2024biorob')" class="togglebib">bibtex</a> |
+        <a href="https://hal.science/hal-04504752v1">HAL</a>
+        
+        <!-- Abstract, hidden by default -->
+        <p id="adjel2024biorob_abs" style="display: none; margin-top:1em;">
+          <i>
+            This study aimed at the estimation of the 3D lower-limb joint kinematics during a sit-to-stand and a squat exercises using a new affordable motion capture system. Utilizing a reduced number of affordable visual inertial measurement units and markerless data, the study investigates the performance of these modalities in comparison to a reference stereophotogrammetric system. Indeed, markerless data are easily accessible from an RGB image, but few studies investigated their accuracy to perform inverse kinematics for rehabilitation exercise. Thus, ankle, knee, and hip joint center positions and joint angles were obtained through a novel sliding windows inverse kinematics algorithm. Joint angles were estimated with an average error of 8.1deg when inertial and visual data were used and 13.4deg when using solely markerless data. Joint center positions also displayed an estimation error reduced by 2.5 times when using the proposed approach over purely markerless data. These results, associated with the real affordability and ease of use of the proposed system open the door to future field applications in both rehabilitation and sport.
+          </i>
+        </p>
+
+        <!-- BibTeX block, hidden by default -->
+        <pre id="adjel2024biorob_bib"
+             class="bibtex-block">
+@inproceedings{adjel2024biorob,
+  TITLE = {{Lower Limbs Human Motion Estimation From Sparse Multi-Modal Measurements}},
+  AUTHOR = {Adjel, Mohamed and Sabbah, Maxime and Dumas, Raphaël and Mirkov, Marta and Mansard, Nicolas and Mohammed, Samer and Bonnet, Vincent},
+  BOOKTITLE = {{IEEE RAS EMBS 10th International Conference on Biomedical Robotics and Biomechatronics}},
+  ADDRESS = {Heidelberg, Germany},
+  YEAR = {2024},
+  MONTH = Sep,
+  URL = {https://hal.science/hal-04504752},
+  PDF = {https://hal.science/hal-04504752v1/file/IEEE_BioRob_HAL.pdf}
+}
+        </pre>
+      </div>
+    </td>
+  </tr>
+</table>
 
 <!-- 
   <tr>
