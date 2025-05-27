@@ -180,6 +180,7 @@
         <a href="https://hal.science/hal-04970974v1/document">pdf</a> |
         <a href="javascript:toggleblock('sabbah2025iros_abs')">abstract</a> |
         <a href="javascript:togglebib('sabbah2025iros')" class="togglebib">bibtex</a> |
+        <a href="https://gitlab.laas.fr/msabbah/panda_torque_mpc">code</a> |
         <a href="https://hal.science/hal-04970974v1">HAL</a>
         
         <!-- Abstract, hidden by default -->
@@ -357,190 +358,108 @@
   </tr>
 </table>
 
-<!-- 
-  <tr>
-    <td width="40%" valign="top" align="center"><a href="https://lecar-lab.github.io/wococo/">
-    <video playsinline autoplay loop muted src="images/wococo/wococo-preview.mp4" poster="./images/loading-icon.gif" alt="sym" width="90%" style="padding-top:0px;padding-bottom:0px;border-radius:15px;"></video>
-    </a></td>
-    <td width="60%" valign="top">
-      <p><a href="https://lecar-lab.github.io/wococo/" id="WoCoCo">
-      <heading>WoCoCo: Learning Whole-Body Humanoid Control with Sequential Contacts</heading></a><br>
-      Chong Zhang*, Wenli Xiao*, Tairan He, Guanya Shi  <br>
-      CoRL 2024 <b style="color:rgb(255, 100, 100);">(Oral)</b><br>
-      </p>
-
-      <div class="paper" id="wococo">
-      <a href="https://lecar-lab.github.io/wococo/">webpage</a> |
-      <a href="https://arxiv.org/pdf/2406.06005">pdf</a> |
-      <a href="javascript:toggleblock('wococo_abs')">abstract</a> |
-      <a shape="rect" href="javascript:togglebib('wococo')" class="togglebib">bibtex</a> |
-      <a href="https://arxiv.org/abs/2406.06005">arXiv</a> |
-      <a href="https://www.youtube.com/watch?v=L18X-QbXqPI&ab_channel=LeCARLabatCMU">teaser video</a> |
-      <a href="https://www.youtube.com/watch?v=_S6DNhPDuTw&t=1s&ab_channel=LeCARLabatCMU">introduction video</a> |
-      <a href="https://spectrum.ieee.org/video-friday-drone-vs-flying-canoe">media (ieee spectrum)</a> |
-      <a href="https://github.com/LeCAR-Lab/wococo">code</a> 
-
-      
-
-      <p align="justify"> <i id="wococo_abs">Humanoid activities involving sequential contacts are crucial for complex robotic interactions and operations in the real world and are traditionally solved by model-based motion planning, which is time-consuming and often relies on simplified dynamics models. Although model-free reinforcement learning (RL) has become a powerful tool for versatile and robust whole-body humanoid control, it still requires tedious task-specific tuning and state machine design and suffers from long-horizon exploration issues in tasks involving contact sequences. In this work, we propose WoCoCo (Whole-Body Control with Sequential Contacts), a unified framework to learn whole-body humanoid control with sequential contacts by naturally decomposing the tasks into separate contact stages. Such decomposition facilitates simple and general policy learning pipelines through task-agnostic reward and sim-to-real designs, requiring only one or two task-related terms to be specified for each task. We demonstrated that end-to-end RL-based controllers trained with WoCoCo enable four challenging whole-body humanoid tasks involving diverse contact sequences in the real world without any motion priors: 1) versatile parkour jumping, 2) box loco-manipulation, 3) dynamic clap-and-tap dancing, and 4) cliffside climbing. We further show that WoCoCo is a general framework beyond humanoid by applying it in 22-DoF dinosaur robot loco-manipulation tasks.</i></p>
-
-<pre xml:space="preserve">
-  @article{zhang2024wococo,
-    title={WoCoCo: Learning Whole-Body Humanoid Control with Sequential Contacts},
-    author={Zhang, Chong and Xiao, Wenli and He, Tairan and Shi, Guanya},
-    journal={arXiv e-prints},
-    pages={arXiv--2406},
-    year={2024}
-  }
-  
-</pre>
-      </div>
-    </td>
-  </tr>
-
-  <tr>
-    <td width="40%" valign="top" align="center">
-      <a href="https://arxiv.org/abs/2302.03122">
-          <img src="images/saferl_survey/saferl_survey.png" alt="sym" width="90%" style="padding-top:0px; padding-bottom:0px; border-radius:15px; height: auto;">
-      </a>
-    </td>
-    <td width="60%" valign="top">
-      <p><a href="https://arxiv.org/abs/2302.03122" id="SAFERL_SURVEY">
-      <heading>State-wise Safe Reinforcement Learning: A Survey</heading></a><br>
-      Weiye Zhao, Tairan He, Rui Chen, Tianhao Wei, Changliu Liu<br>
-      IJCAI 2023<br>
-      </p>
-
-      <div class="paper" id="saferl_survey">
-      <a href="https://arxiv.org/pdf/2302.03122.pdf">pdf</a> |
-      <a href="javascript:toggleblock('saferl_survey_abs')">abstract</a> |
-      <a shape="rect" href="javascript:togglebib('saferl_survey')" class="togglebib">bibtex</a> |
-      <a href="https://arxiv.org/abs/2302.03122">arXiv</a> 
-
-      <p align="justify"> <i id="saferl_survey_abs">Despite the tremendous success of Reinforcement Learning (RL) algorithms in simulation environments, applying RL to real-world applications still faces many challenges. A major concern is safety, in another word, constraint satisfaction. State-wise constraints are one of the most common constraints in real-world applications and one of the most challenging constraints in Safe RL. Enforcing state-wise constraints is necessary and essential to many challenging tasks such as autonomous driving, robot manipulation. This paper provides a comprehensive review of existing approaches that address state-wise constraints in RL. Under the framework of State-wise Constrained Markov Decision Process (SCMDP), we will discuss the connections, differences, and trade-offs of existing approaches in terms of (i) safety guarantee and scalability, (ii) safety and reward performance, and (iii) safety after convergence and during training. We also summarize limitations of current methods and discuss potential future directions.</i></p>
-
-<pre xml:space="preserve">
-  @inproceedings{ijcai2023p763,
-    title     = {State-wise Safe Reinforcement Learning: A Survey},
-    author    = {Zhao, Weiye and He, Tairan and Chen, Rui and Wei, Tianhao and Liu, Changliu},
-    booktitle = {Proceedings of the Thirty-Second International Joint Conference on
-                 Artificial Intelligence, {IJCAI-23}},
-    publisher = {International Joint Conferences on Artificial Intelligence Organization},
-    editor    = {Edith Elkind},
-    pages     = {6814--6822},
-    year      = {2023},
-    month     = {8},
-    note      = {Survey Track},
-    doi       = {10.24963/ijcai.2023/763},
-    url       = {https://doi.org/10.24963/ijcai.2023/763},
-  }
-</pre>
-      </div>
-    </td>
-  </tr>
-
-
-  <tr>
-    <td width="40%" valign="top" align="center">
-      <a href="https://arxiv.org/abs/2209.09134">
-          <img src="images/sisos/sisos.png" alt="sym" width="90%" style="padding-top:0px; padding-bottom:0px; border-radius:15px; height: auto;">
-      </a>
-    </td>
-    <td width="60%" valign="top">
-      <p><a href="https://arxiv.org/abs/2302.03122" id="SISOS">
-      <heading>Safety Index Synthesis via Sum-of-Squares Programming</heading></a><br>
-      Weiye Zhao*, Tairan He*, Tianhao Wei, Simin Liu, Changliu Liu<br>
-      ACC 2023<br>
-      </p>
-
-      <div class="paper" id="sisos">
-      <a href="https://arxiv.org/pdf/2209.09134.pdf">pdf</a> |
-      <a href="javascript:toggleblock('sisos_abs')">abstract</a> |
-      <a shape="rect" href="javascript:togglebib('sisos')" class="togglebib">bibtex</a> |
-      <a href="https://arxiv.org/abs/2209.09134">arXiv</a> 
-
-      <p align="justify"> <i id="sisos_abs">Control systems often need to satisfy strict safety requirements. Safety index provides a handy way to evaluate the safety level of the system and derive the resulting safe control policies. However, designing safety index functions under control limits is difficult and requires a great amount of expert knowledge. This paper proposes a framework for synthesizing the safety index for general control systems using sum-of-squares programming. Our approach is to show that ensuring the non-emptiness of safe control on the safe set boundary is equivalent to a local manifold positiveness problem. We then prove that this problem is equivalent to sum-of-squares programming via the Positivstellensatz of algebraic geometry. We validate the proposed method on robot arms with different degrees of freedom and ground vehicles. The results show that the synthesized safety index guarantees safety and our method is effective even in high-dimensional robot systems.</i></p>
-
-<pre xml:space="preserve">
-  @inproceedings{zhao2023safety,
-    title={Safety index synthesis via sum-of-squares programming},
-    author={Zhao, Weiye and He, Tairan and Wei, Tianhao and Liu, Simin and Liu, Changliu},
-    booktitle={2023 American Control Conference (ACC)},
-    pages={732--737},
-    year={2023},
-    organization={IEEE}
-  }
-</pre>
-      </div>
-    </td>
-  </tr>
-
-
-  <tr>
-    <td width="40%" valign="top" align="center">
-      <a href="https://arxiv.org/abs/2210.01041">
-          <img src="images/uaissa/uaissa.png" alt="sym" width="90%" style="padding-top:0px; padding-bottom:0px; border-radius:15px; height: auto;">
-      </a>
-    </td>
-    <td width="60%" valign="top">
-      <p><a href="https://arxiv.org/abs/2302.03122" id="UAISSA">
-      <heading>Probabilistic Safeguard for Reinforcement Learning Using Safety Index Guided Gaussian Process Models</heading></a><br>
-      Weiye Zhao*, Tairan He*, Changliu Liu<br>
-      L4DC 2023<br>
-      </p>
-
-      <div class="paper" id="uaissa">
-      <a href="https://arxiv.org/pdf/2210.01041.pdf">pdf</a> |
-      <a href="javascript:toggleblock('uaissa_abs')">abstract</a> |
-      <a shape="rect" href="javascript:togglebib('uaissa')" class="togglebib">bibtex</a> |
-      <a href="https://arxiv.org/abs/2210.01041">arXiv</a> 
-
-      <p align="justify"> <i id="uaissa_abs">Safety is one of the biggest concerns to applying reinforcement learning (RL) to the physical world. In its core part, it is challenging to ensure RL agents persistently satisfy a hard state constraint without white-box or black-box dynamics models. This paper presents an integrated model learning and safe control framework to safeguard any agent, where its dynamics are learned as Gaussian processes. The proposed theory provides (i) a novel method to construct an offline dataset for model learning that best achieves safety requirements; (ii) a parameterization rule for safety index to ensure the existence of safe control; (iii) a safety guarantee in terms of probabilistic forward invariance when the model is learned using the aforementioned dataset. Simulation results show that our framework guarantees almost zero safety violation on various continuous control tasks.</i></p>
-
-<pre xml:space="preserve">
-  @inproceedings{zhao2023probabilistic,
-    title={Probabilistic safeguard for reinforcement learning using safety index guided gaussian process models},
-    author={Zhao, Weiye and He, Tairan and Liu, Changliu},
-    booktitle={Learning for Dynamics and Control Conference},
-    pages={783--796},
-    year={2023},
-    organization={PMLR}
-  }
-</pre>
-      </div>
-    </td>
-  </tr> -->
-
-
-<!-- <table width="100%" align="center" border="0" cellspacing="0" cellpadding="10">
-  <tr><td><sectionheading>&nbsp;&nbsp;Projects</sectionheading></td></tr>
-</table>
 <table width="100%" align="center" border="0" cellspacing="0" cellpadding="15">
-
   <tr>
     <td width="40%" valign="top" align="center">
-      <a href="https://www.bilibili.com/video/BV1Rp4y187ZJ">
-          <img src="images/wkfg/wkfgicon.png" alt="sym" width="70%" style="padding-top:0px; padding-bottom:0px; border-radius:15px; height: auto;">
+      <a href="https://gepettoweb.laas.fr/articles/figaroh-2023.html">
+        <video playsinline autoplay loop muted
+               src="images/nguyen2023figaroh/demo.mp4"
+               poster="./images/loading-icon.gif"
+               alt="sym" width="90%"
+               style="border-radius:15px;"></video>
       </a>
     </td>
     <td width="60%" valign="top">
-      <p><a href="https://www.bilibili.com/video/BV1Rp4y187ZJ" id="AUTOCOST">
-      <heading>SJTU Anonymous Forum 「无可奉告」</heading></a><br>
+      <p>
+        <a href="https://gepettoweb.laas.fr/articles/figaroh-2023.html">
+          <strong>FIGAROH: a Python toolbox for dynamic identification and geometric calibration of robots and humans</strong>
+        </a><br>
+        Dinh Vinh Thanh Nguyen, Vincent Bonnet, Maxime Sabbah, Maxime Gautier, Pierre Fernbach, Florent Lamiraux<br>
+        IEEE Int. Conf. on Humanoids Robots (Humanoids), Dec 2023, Austin, USA
       </p>
 
-      <div class="paper" id="autocost">
-      <a href="https://github.com/TairanHe/SJTU-Anonymous_Forum"> Android Code</a> |
-      <a href="https://github.com/oscardhc/Forum"> iOS Code</a> |
-      <a href="http://wukefenggao.cn"> Project Page</a> |
-      <a href="https://www.bilibili.com/video/BV1Rp4y187ZJ"> Farewell Video</a>
+      <div class="paper">
+        <a href="https://gepettoweb.laas.fr/articles/figaroh-2023.html">webpage</a> |
+        <a href="https://laas.hal.science/hal-04234676v2/document">pdf</a> |
+        <a href="javascript:toggleblock('nguyen2023figaroh_abs')">abstract</a> |
+        <a href="javascript:togglebib('nguyen2023figaroh')" class="togglebib">bibtex</a> |
+        <a href="https://gitlab.laas.fr/gepetto/figaroh">code</a> |
+        <a href="https://laas.hal.science/hal-04234676v2">HAL</a>
+        
+        <!-- Abstract, hidden by default -->
+        <p id="nguyen2023figaroh_abs" style="display: none; margin-top:1em;">
+          <i>
+            The accuracy of the geometric and dynamic models for robots and humans is crucial for simulation, control, and motion analysis. For example, joint torque, which is a function of geometric and dynamic parameters, is a critical variable that heavily impacts the performance of model-based control, or that can motivate a clinical decision after a biomechanical analysis. Fortunately, these models can be identified using extensiveworks from literature. However, for a non-expert, building an identification model and designing an experimentation plan,which should not require long hours and/or lead to poor results, is not a trivial task, especially for anthropometric structuressuch as humanoids or humans that need frequent update. In this work, we propose a unified framework for geometric calibration and dynamic identification in the form of a Python open-source toolbox. Besides identification model building and data processing, the toolbox can automatically generate exciting postures and motions to minimize the experimental burden from the robot, measurements, and environment description.The possibilities of this toolbox are exemplified with several datasets of human, humanoid, and serial robots.
+          </i>
+        </p>
 
-      <p align="justify"> <i id="wkfg_abs">A carefree forum platform for SJTUers sharing and talking with anonymous identity. More than <font color="red"><em><strong>10000+</strong></em></font> users used「无可奉告」in the SJTU campus.</i></p>
-
+        <!-- BibTeX block, hidden by default -->
+        <pre id="nguyen2023figaroh_bib"
+             class="bibtex-block">
+@inproceedings{nguyen2023figaroh,
+  title={FIGAROH: a Python toolbox for dynamic identification and geometric calibration of robots and humans},
+  author={Nguyen, Thanh DV and Bonnet, Vincent and Sabbah, Maxime and Gautier, Maxime and Fernbach, Pierre and Lamiraux, Florent},
+  booktitle={2023 IEEE-RAS 22nd International Conference on Humanoid Robots (Humanoids)},
+  pages={1--8},
+  year={2023},
+  organization={IEEE}
+}
+        </pre>
       </div>
     </td>
   </tr>
-</table> -->
+</table>
 
+
+<table width="100%" align="center" border="0" cellspacing="0" cellpadding="15">
+  <tr>
+    <td width="40%" valign="top" align="center">
+      <a href="https://ieeexplore.ieee.org/document/10342040">
+        <!-- Replace with your image URL -->
+        <img src="images/adjel2023iros/demo.png"
+             alt="Paper preview"
+             width="90%"
+             style="border-radius:15px;"/>
+      </a>
+    </td>
+    <td width="60%" valign="top">
+      <p>
+        <a href="https://ieeexplore.ieee.org/document/10342040">
+          <strong>Multi-Modal Upper Limbs Human Motion Estimation from a Reduced Set of Affordable Sensors</strong>
+        </a><br>
+        Mohamed Adjel, Maxime Sabbah, Raphaël Dumas, Nicolas Mansard, Samer Mohammed, Bruno Watier, Vincent Bonnet<br>
+        IEEE Int. Conf. on Intelligent and Robotics Systems (IROS), Oct 2023, Detroit, USA
+      </p>
+
+      <div class="paper">
+        <a href="https://ieeexplore.ieee.org/document/10342040">webpage</a> |
+        <a href="https://hal.science/hal-04610568/document">pdf</a> |
+        <a href="javascript:toggleblock('adjel2023iros_abs')">abstract</a> |
+        <a href="javascript:togglebib('adjel2023iros')" class="togglebib">bibtex</a> |
+        <a href="https://hal.science/hal-04610568">HAL</a>
+        
+        <!-- Abstract, hidden by default -->
+        <p id="adjel2023iros_abs" style="display: none; margin-top:1em;">
+          <i>
+            This study aims at developing a new affordable motion capture system for human upper limbs' joint kinematics estimation based on a reduced set of visual inertial measurement units coupled with a markerless skeleton tracking algorithm. The markerless skeleton tracking algorithm allows to alleviate the kinematic redundancy that is observed if only a single visual inertial measurement unit is used at the hand level but it introduces undesired outliers. A Sliding Window Inverse Kinematics Algoritm based on a biomechanical model is proposed to filter out outliers. It has the advantage to constrain the evolution of joint kinematics while being able to handle multi- modalities. The proposed system was validated with five healthy volunteers performing a popular rehabilitation pick and place task. Joint angles estimated using our method were compared with the ones obtained using a reference stereophotogrammetric system. The results showed an average root mean square error of 9.7deg along with an average correlation of 0.8. These results compare favorably with literature results obtained with more numerous and relatively costly sensors or more elaborated and expensive markerless systems.
+          </i>
+        </p>
+
+        <!-- BibTeX block, hidden by default -->
+        <pre id="adjel2023iros_bib" class="bibtex-block">
+@inproceedings{adjel2023iros,
+  title={Multi-modal upper limbs human motion estimation from a reduced set of affordable sensors},
+  author={Adjel, Mohamed and Sabbah, Maxime and Dumas, Raphael and Mansard, Nicolas and Mohammed, Samer and Watier, Bruno and Bonnet, Vincent},
+  booktitle={2023 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  pages={10926--10932},
+  year={2023},
+  organization={IEEE}
+}
+        </pre>
+      </div>
+    </td>
+  </tr>
+</table>
 
 <table width="100%" align="center" border="0" cellspacing="0" cellpadding="10">
   <tr><td><sectionheading>&nbsp;&nbsp;Reviewer Service</sectionheading></td></tr>
