@@ -6,32 +6,25 @@ on:
       - main
 
 permissions:
-  pages: write       # to allow uploading + deploying
-  id-token: write    # for OIDC auth during deploy
+  contents: read    # <--- important pour checkout
+  pages: write
+  id-token: write
 
 jobs:
-  # 1) Build & upload the site
   build:
     runs-on: ubuntu-latest
     outputs:
       artifact_name: github-pages
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
-        with:
-          # If you want to build your private fork:
-          repository: MaximeSabbah/MaximeSabbah.github.io
-          token: ${{ secrets.PAT_READ }}
+        uses: actions/checkout@v4   # plus de 'with:'
 
       - name: Build site with Jekyll
         uses: actions/jekyll-build-pages@v1
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
-        # by default this artifacts gets the name "github-pages"
-  
-            
-  # 3) Deploy to GitHub Pages
+
   deploy:
     needs: [build]
     runs-on: ubuntu-latest
